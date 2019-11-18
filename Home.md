@@ -1,3 +1,5 @@
+![](https://github.com/ProofofADA/Proof-of-ADA/blob/master/PoA-better.PNG)
+
 # Proof of ADA: Commissionless Staking on the Cardano Blockchain #
 
 ## Stake Pool Address ## 
