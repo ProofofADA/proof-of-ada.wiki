@@ -13,6 +13,6 @@
 
 ### Staking Maturity Equation ###
 
-![](https://github.com/ProofofADA/Proof-of-ADA/blob/master/reward_function%20(2).png)
+![](https://github.com/ProofofADA/proof-of-ada/blob/master/reward_function%20(3).png)
  
 ## You Will Actually Pay Less With the Proof of ADA Staking Maturity Model ##
