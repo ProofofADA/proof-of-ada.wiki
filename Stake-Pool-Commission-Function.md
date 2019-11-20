@@ -1,0 +1,1 @@
+![](https://github.com/ProofofADA/proof-of-ada/blob/master/reward_function%20(6).png)
