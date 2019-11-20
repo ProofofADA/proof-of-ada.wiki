@@ -1,5 +1,7 @@
 # Proof of ADA Nodes Do Not Experience Downtime # 
 
+![](https://github.com/ProofofADA/proof-of-ada/blob/master/diagnostic.png)
+
 ## Automated Health Status Checks ##
 
 Nodes can crash; things happen. Without properly timed automated health status checks, nodes can crash and remain crashed indefinitely. Crashed nodes will lose sync with the Cardano blockchain and will therefore not be able to generate new blocks. Nodes are compensated for producing new blocks. If a node is crashed and cannot produce a new block, no staking rewards are paid to the node. Proof of ADA Nodes perform timely health status checks constantly to identify and recitfy failures as quickly as possible. 
