@@ -1,6 +1,6 @@
 ## <img src=https://github.com/ProofofADA/proof-of-ada/blob/master/secure.png alt=alt text width=250 height=250> Firewalls and Encryption ##
 
-While the staking reward distributions in the Cardano blockchain occur at the protocol level, ***Proof of ADA*** assumes custody of some users staking rewards to be given back. As such, ***Proof of ADA*** nodes are highly secure to prevent fraudulent activity at the node level.
+While the staking reward distributions on the Cardano blockchain occur at the protocol level, ***Proof of ADA*** assumes temporary custody of some users' staking rewards to be given back. As such, ***Proof of ADA*** nodes are highly secure to prevent fraudulent activity at the node level.
 
 ## <img src=https://github.com/ProofofADA/proof-of-ada/blob/master/diagnose.png alt=alt text width=250 height=280> Automated Health Status Checks ##
 
