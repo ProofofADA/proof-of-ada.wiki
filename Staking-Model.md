@@ -8,7 +8,7 @@
 
 ![](https://github.com/ProofofADA/proof-of-ada/blob/master/variable_explain.PNG)
 
----# 
+---
 
 ## ***Proof of ADA*** Has Incentives for Big and Small ADA Holers ## 
 
