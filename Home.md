@@ -3,6 +3,12 @@
 # Proof of ADA #
 ### *Prices Go Up. Commissions Go Down* ###
 
+## Stake Pool Commission ##
+
+```
+0.00 - 5.00 % , based on price (USD) of ADA and total number of ADA staked
+```
+
 ## Stake Pool ID ## 
 
 ```
