@@ -1,5 +1,3 @@
-# Proof of ADA Nodes Do Not Experience Downtime # 
-
 ![](https://github.com/ProofofADA/proof-of-ada/blob/master/diagnostic.png)
 
 ## Automated Health Status Checks ##
