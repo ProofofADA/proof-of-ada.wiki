@@ -1,1 +1,1 @@
-Proof of ADA: Commissionless Staking on the Cardano Blockchain
+Proof of ADA: Prices Go Up. Commissions Go Down.
