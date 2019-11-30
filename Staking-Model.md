@@ -43,4 +43,4 @@ Zero commission staking is available to larger wallets. Depending on the size of
 
 ![](https://github.com/ProofofADA/proof-of-ada/blob/master/variable_explain.PNG)
 
-
+***'log' is log-10 and is not naturally logarithmic***
