@@ -15,7 +15,7 @@ Staking rewards are distributed at the protocol level on the Cardano blockchain.
 ## Stake Pool ID ## 
 
 ```
- 00a42ea66e2491c9433d20f2025474392820fb124cb9a34ffbd8360bd1b0520c 
+ 747cf33b55df8b2b61c8854e53a4c17eb08258bfa04e86c1a6b1d4585df3f1e3 
 ```
 
 ## Stake Pool Ticker Symbol ## 
